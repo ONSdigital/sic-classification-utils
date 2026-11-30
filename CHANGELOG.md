@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ---
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-30
+
 ## Changed
 - Upgraded survey-assist-utils to v0.0.9 and its required Google Cloud Storage and LangChain integrations.
 - Replaced legacy LangChain prompt and parser imports with langchain-core imports.
