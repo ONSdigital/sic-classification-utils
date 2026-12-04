@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 ---
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-04
+
+### Changed
+
+- Updated survey-assist-utils 
+
 ## [0.2.0] - 2026-11-30
 
 ## Changed
